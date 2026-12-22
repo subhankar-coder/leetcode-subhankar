@@ -1,0 +1,9 @@
+{
+  "titleSlug": "unique-paths-ii",
+  "frontendQuestionId": "63",
+  "questionId": "63",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[0,0,0],[0,1,0],[0,0,0]]\n[[0,1],[0,0]]",
+  "metaData": "{\r\n  \"name\": \"uniquePathsWithObstacles\",\r\n  \"params\": [\r\n    {\r\n      \"name\": \"obstacleGrid\",\r\n      \"type\": \"integer[][]\"\r\n    }\r\n  ],\r\n  \"return\": {\r\n    \"type\": \"integer\"\r\n  }\r\n}",
+  "study_plan_slug": ""
+}

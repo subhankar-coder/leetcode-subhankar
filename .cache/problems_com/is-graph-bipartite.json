@@ -1,0 +1,9 @@
+{
+  "titleSlug": "is-graph-bipartite",
+  "frontendQuestionId": "785",
+  "questionId": "801",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[1,2,3],[0,2],[0,1,3],[0,2]]\n[[1,3],[0,2],[1,3],[0,2]]",
+  "metaData": "{\r\n  \"name\": \"isBipartite\",\r\n  \"params\": [\r\n    {\r\n      \"name\": \"graph\",\r\n      \"type\": \"integer[][]\"\r\n    }\r\n  ],\r\n  \"return\": {\r\n    \"type\": \"boolean\"\r\n  }\r\n}\r\n",
+  "study_plan_slug": ""
+}

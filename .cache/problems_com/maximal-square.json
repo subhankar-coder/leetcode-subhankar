@@ -1,0 +1,9 @@
+{
+  "titleSlug": "maximal-square",
+  "frontendQuestionId": "221",
+  "questionId": "221",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[\"1\",\"0\",\"1\",\"0\",\"0\"],[\"1\",\"0\",\"1\",\"1\",\"1\"],[\"1\",\"1\",\"1\",\"1\",\"1\"],[\"1\",\"0\",\"0\",\"1\",\"0\"]]\n[[\"0\",\"1\"],[\"1\",\"0\"]]\n[[\"0\"]]",
+  "metaData": "{\r\n  \"name\": \"maximalSquare\",\r\n  \"params\": [\r\n    {\r\n      \"name\": \"matrix\",\r\n      \"type\": \"character[][]\"\r\n    }\r\n  ],\r\n  \"return\": {\r\n    \"type\": \"integer\"\r\n  }\r\n}",
+  "study_plan_slug": ""
+}

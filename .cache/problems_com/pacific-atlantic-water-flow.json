@@ -1,0 +1,9 @@
+{
+  "titleSlug": "pacific-atlantic-water-flow",
+  "frontendQuestionId": "417",
+  "questionId": "417",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[1,2,2,3,5],[3,2,3,4,4],[2,4,5,3,1],[6,7,1,4,5],[5,1,1,2,4]]\n[[1]]",
+  "metaData": "{\n  \"name\": \"pacificAtlantic\",\n  \"params\": [\n    {\n      \"name\": \"heights\",\n      \"type\": \"integer[][]\"\n    }\n  ],\n  \"return\": {\n    \"type\": \"list<list<integer>>\"\n  }\n}",
+  "study_plan_slug": ""
+}

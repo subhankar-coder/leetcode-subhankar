@@ -1,0 +1,9 @@
+{
+  "titleSlug": "number-of-provinces",
+  "frontendQuestionId": "547",
+  "questionId": "547",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[1,1,0],[1,1,0],[0,0,1]]\n[[1,0,0],[0,1,0],[0,0,1]]",
+  "metaData": "{\n  \"name\": \"findCircleNum\",\n  \"params\": [\n    {\n      \"name\": \"isConnected\",\n      \"type\": \"integer[][]\"\n    }\n  ],\n  \"return\": {\n    \"type\": \"integer\"\n  },\n  \"manual\": false\n}",
+  "study_plan_slug": ""
+}

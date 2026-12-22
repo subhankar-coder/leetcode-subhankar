@@ -1,0 +1,9 @@
+{
+  "titleSlug": "01-matrix",
+  "frontendQuestionId": "542",
+  "questionId": "542",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[0,0,0],[0,1,0],[0,0,0]]\n[[0,0,0],[0,1,0],[1,1,1]]",
+  "metaData": "{\n  \"name\": \"updateMatrix\",\n  \"params\": [\n    {\n      \"name\": \"mat\",\n      \"type\": \"integer[][]\"\n    }\n  ],\n  \"return\": {\n    \"type\": \"integer[][]\"\n  }\n}",
+  "study_plan_slug": ""
+}

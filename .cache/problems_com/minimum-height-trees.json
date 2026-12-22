@@ -1,0 +1,9 @@
+{
+  "titleSlug": "minimum-height-trees",
+  "frontendQuestionId": "310",
+  "questionId": "310",
+  "difficulty": "Medium",
+  "exampleTestcases": "4\n[[1,0],[1,2],[1,3]]\n6\n[[3,0],[3,1],[3,2],[3,4],[5,4]]",
+  "metaData": "{\r\n  \"name\": \"findMinHeightTrees\",\r\n  \"params\": [\r\n    {\r\n      \"name\": \"n\",\r\n      \"type\": \"integer\"\r\n    },\r\n    {\r\n      \"name\": \"edges\",\r\n      \"type\": \"integer[][]\"\r\n    }\r\n  ],\r\n  \"return\": {\r\n    \"type\": \"list<integer>\"\r\n  }\r\n}",
+  "study_plan_slug": ""
+}

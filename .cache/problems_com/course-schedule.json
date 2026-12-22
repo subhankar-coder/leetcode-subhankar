@@ -1,0 +1,9 @@
+{
+  "titleSlug": "course-schedule",
+  "frontendQuestionId": "207",
+  "questionId": "207",
+  "difficulty": "Medium",
+  "exampleTestcases": "2\n[[1,0]]\n2\n[[1,0],[0,1]]",
+  "metaData": "{\r\n  \"name\": \"canFinish\",\r\n  \"params\": [\r\n    {\r\n      \"name\": \"numCourses\",\r\n      \"type\": \"integer\"\r\n    },\r\n    {\r\n      \"name\": \"prerequisites\",\r\n      \"type\": \"integer[][]\"\r\n    }\r\n  ],\r\n  \"return\": {\r\n    \"type\": \"boolean\"\r\n  }\r\n}",
+  "study_plan_slug": ""
+}

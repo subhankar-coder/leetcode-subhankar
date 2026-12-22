@@ -1,0 +1,9 @@
+{
+  "titleSlug": "clone-graph",
+  "frontendQuestionId": "133",
+  "questionId": "133",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[2,4],[1,3],[2,4],[1,3]]\n[[]]\n[]",
+  "metaData": "{\n  \"name\": \"cloneGraph\",\n  \"params\": [\n    {\n      \"name\": \"edges\",\n      \"type\": \"integer[][]\"\n    }\n  ],\n  \"return\": {\n    \"type\": \"boolean\"\n  },\n  \"languages\": [\n    \"cpp\",\n    \"java\",\n    \"python\",\n    \"csharp\",\n    \"javascript\",\n    \"python3\",\n    \"golang\",\n    \"swift\",\n    \"kotlin\",\n    \"ruby\",\n    \"c\",\n    \"scala\",\n    \"php\",\n    \"typescript\"\n  ],\n  \"manual\": true,\n    \"typescriptCustomType\" : \"class _Node {\\n    val: number\\n    neighbors: _Node[]\\n\\n    constructor(val?: number, neighbors?: _Node[]) {\\n        this.val = (val===undefined ? 0 : val)\\n        this.neighbors = (neighbors===undefined ? [] : neighbors)\\n    }\\n}\\n\"\n\n}",
+  "study_plan_slug": ""
+}

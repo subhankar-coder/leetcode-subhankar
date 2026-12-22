@@ -1,0 +1,9 @@
+{
+  "titleSlug": "dungeon-game",
+  "frontendQuestionId": "174",
+  "questionId": "174",
+  "difficulty": "Hard",
+  "exampleTestcases": "[[-2,-3,3],[-5,-10,1],[10,30,-5]]\n[[0]]",
+  "metaData": "{\r\n  \"name\": \"calculateMinimumHP\",\r\n  \"params\": [\r\n    {\r\n      \"name\": \"dungeon\",\r\n      \"type\": \"integer[][]\"\r\n    }\r\n  ],\r\n  \"return\": {\r\n    \"type\": \"integer\"\r\n  }\r\n}",
+  "study_plan_slug": ""
+}

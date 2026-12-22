@@ -1,0 +1,9 @@
+{
+  "titleSlug": "shortest-bridge",
+  "frontendQuestionId": "934",
+  "questionId": "971",
+  "difficulty": "Medium",
+  "exampleTestcases": "[[0,1],[1,0]]\n[[0,1,0],[0,0,0],[0,0,1]]\n[[1,1,1,1,1],[1,0,0,0,1],[1,0,1,0,1],[1,0,0,0,1],[1,1,1,1,1]]",
+  "metaData": "{\n  \"name\": \"shortestBridge\",\n  \"params\": [\n    {\n      \"name\": \"grid\",\n      \"type\": \"integer[][]\"\n    }\n  ],\n  \"return\": {\n    \"type\": \"integer\"\n  }\n}",
+  "study_plan_slug": ""
+}
